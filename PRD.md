@@ -128,15 +128,15 @@ Project Camp Backend is a RESTful API service designed to support collaborative 
 
 | Feature                    | Admin | Project Admin | Member |
 | -------------------------- | ----- | ------------- | ------ |
-| Create Project             | ✓     | ✗             | ✗      |
-| Update/Delete Project      | ✓     | ✗             | ✗      |
-| Manage Project Members     | ✓     | ✗             | ✗      |
-| Create/Update/Delete Tasks | ✓     | ✓             | ✗      |
-| View Tasks                 | ✓     | ✓             | ✓      |
-| Update Subtask Status      | ✓     | ✓             | ✓      |
-| Create/Delete Subtasks     | ✓     | ✓             | ✗      |
-| Create/Update/Delete Notes | ✓     | ✗             | ✗      |
-| View Notes                 | ✓     | ✓             | ✓      |
+| Create Project             | ✓     | ✗            | ✗      |
+| Update/Delete Project      | ✓     | ✗            | ✗      |
+| Manage Project Members     | ✓     | ✗            | ✗      |
+| Create/Update/Delete Tasks | ✓     | ✓            | ✗      |
+| View Tasks                 | ✓     | ✓            | ✓      |
+| Update Subtask Status      | ✓     | ✓            | ✓      |
+| Create/Delete Subtasks     | ✓     | ✓            | ✗      |
+| Create/Update/Delete Notes | ✓     | ✗            | ✗      |
+| View Notes                 | ✓     | ✓            | ✓      |
 
 #### 4.3 Data Models
 
